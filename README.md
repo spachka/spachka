@@ -17,14 +17,13 @@
   <br>may not answer you if I find you annoying or I don't know how to answer you (I'm so sorry)
   <br>dni if you're a yumeshipper, xenophobic, homophobic or racist
   <br><br>ty for attention!!!!! and for gaf
-  <h6>and remember to love yourself<br></h6>
+  <h6>⠀____________________________________⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>⠀/⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀\⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>⠀| ⠀and remember to love yourself_⠀ |⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>\___________⠀⠀⠀⠀_____________________/⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>/ ⠀  /⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>/⠀/⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>/⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</h6>
+
 
   
 
   </details>⠀
   </div>
-
-
 </details>
 </i>
 </div>
