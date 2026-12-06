@@ -1,7 +1,7 @@
 
 <div align="center">
   
-<img src="https://blob.gifcities.org/gifcities/7GC3T4SSOISG76KHCTQGRBVYW3SJ5KIQ.gif"> ![](https://komarev.com/ghpvc/?username=spachka&color=gray&style=plastic&label=eeehaw:) 
+<img src="https://blob.gifcities.org/gifcities/7GC3T4SSOISG76KHCTQGRBVYW3SJ5KIQ.gif"> 
 
 </div>
 
