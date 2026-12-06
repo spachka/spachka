@@ -17,6 +17,8 @@
   <br>may not answer you if I find you annoying or I don't know how to answer you (I'm so sorry)
   <br>dni if you're a yumeshipper, xenophobic, homophobic or racist
   <br><br>ty for attention!!!!! and for gaf
+
+  <br><br>
   <h6>⠀____________________________________⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>⠀/⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀\⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>⠀| ⠀and remember to love yourself_⠀ |⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>\___________⠀⠀⠀⠀_____________________/⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>/ ⠀  /⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>/⠀/⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>/⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</h6>
 
 
@@ -28,7 +30,7 @@
 </div>
 
 <div align="center">
-<img src="1793265498.yaneponimayou_68747470733a2f2f63646e2e70686f746f746f75726c2e636f6d2f667265652f323032362d30362d31342d35336335343566322d326538652d343965622d___.gif" width="500px"
+<img src="1793265498.yaneponimayou_68747470733a2f2f63646e2e70686f746f746f75726c2e636f6d2f667265652f323032362d30362d31342d35336335343566322d326538652d343965622d___.gif" width="450px"
 
 
 </div>
