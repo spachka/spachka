@@ -11,12 +11,13 @@
 
   <details>
   <summary>   <img src="https://i.ibb.co/9H8Pgcg1/2.gif" align = "center" width="250px"> <h2><i>\)_'7%_7%ￆﾭ\ ???</i></h2> <img src="d9ade2030f7e4aea8cf2f1407f473ced.gif" align="center" width="250px"> </summary>
-      <br>hello<br>
+      hello<br>
     
-  I'm mostly offtab, so may be not responsible
+  I'm mostly offtab, so may not be responsible at all
   <br>may not answer you if I find you annoying or I don't know how to answer you (I'm so sorry)
   <br>dni if you're a yumeshipper, xenophobic, homophobic or racist
-  <br><br>ty for attention!!!!! and for gaf<br>
+  <br><br>ty for attention!!!!! and for gaf
+  <h6>and remember to love yourself <br></h6>
   
   
 
