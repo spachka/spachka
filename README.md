@@ -18,6 +18,7 @@
   <br>dni if you're a yumeshipper, xenophobic, homophobic or racist
   <br><br>ty for attention!!!!! and for gaf
   <h6>and remember to love yourself<br></h6>
+  <img src="https://blob.gifcities.org/gifcities/IHYSQCB7OFKRKIAW26VQOSE4OGXZRDKS.gif">  <img src="https://blob.gifcities.org/gifcities/IHYSQCB7OFKRKIAW26VQOSE4OGXZRDKS.gif">  <img src="https://blob.gifcities.org/gifcities/IHYSQCB7OFKRKIAW26VQOSE4OGXZRDKS.gif">
   
   
 
