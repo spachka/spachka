@@ -25,7 +25,6 @@
   </details>⠀
   </div>
 </details>
-</i>
 </div>
 
 <div align="center">
