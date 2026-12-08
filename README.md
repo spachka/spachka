@@ -13,7 +13,7 @@
   <summary>   <img src="https://i.ibb.co/9H8Pgcg1/2.gif" align = "center" width="250px"> <h2><i>\)_'7%_7%ￆﾭ\ ???</i></h2> <img src="d9ade2030f7e4aea8cf2f1407f473ced.gif" align="center" width="250px"> </summary>
       hello<br>
     
-  I'm mostly offtab, so may not be responsible at all. 'll read your whisper message later
+  I'm mostly offtab, so may not be responsible at all. 'll read your whisper messages later
   <br>may not answer you if I find you annoying (I'm so sorry)
   <br>dni if you're a yumeshipper, xenophobic, homophobic or racist
   <br><br>ty for attention!! and for gaf
